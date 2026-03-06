@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Mario Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <h1>Mini Mario</h1>
+      <p class="help">Arrow keys to move · Space to jump · Collect coins and avoid enemies.</p>
+      <canvas id="game" width="960" height="540" aria-label="Mini Mario game canvas"></canvas>
+      <div class="hud">
+        <span id="score">Score: 0</span>
+        <span id="lives">Lives: 3</span>
+      </div>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>
